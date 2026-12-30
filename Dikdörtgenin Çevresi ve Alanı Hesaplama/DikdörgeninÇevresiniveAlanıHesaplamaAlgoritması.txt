@@ -1,0 +1,15 @@
+----------------------------------------------------
+Dikdörtgenin Çevresi ve Alanı Hesaplama Algoritması
+----------------------------------------------------
+1- Başla
+2- Yaz "X Kenarının Uzunluğu"
+3- Oku X
+4- Yaz "Y Kenarının Uzunluğu"
+5- Oku Y
+6- Cevre = 2 * (X + Y)
+7- Alan = X * Y
+8- Yaz "Çevre"
+9- Yaz Cevre
+10- Yaz "Alan"
+11- Yaz Alan
+12- Dur 
