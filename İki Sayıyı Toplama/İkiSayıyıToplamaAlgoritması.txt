@@ -1,0 +1,12 @@
+---------------------------------
+İki Sayıyı Toplama Algoritması
+---------------------------------
+1- Başla
+2- Yaz "Birinci Sayıyı Giriniz"
+3- Oku Birinci_Sayi
+4- Yaz "İkinci Sayıyı Giriniz"
+5- Oku İkinci_Sayi
+6- Toplam = Birinci_Sayi + İkinci_Sayi
+7- Yaz "Girdiğniz Sayıların Toplamı"
+8- Yaz Toplam
+9- Dur
