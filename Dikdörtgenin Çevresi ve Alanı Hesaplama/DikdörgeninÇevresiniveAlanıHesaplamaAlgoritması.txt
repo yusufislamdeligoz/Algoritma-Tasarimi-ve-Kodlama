@@ -12,4 +12,4 @@ Dikdörtgenin Çevresi ve Alanı Hesaplama Algoritması
 9- Yaz Cevre
 10- Yaz "Alan"
 11- Yaz Alan
-12- Dur 
+12- Dur  
