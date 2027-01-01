@@ -1,0 +1,12 @@
+--------------------------
+Koninin Hacmini Hesaplama
+--------------------------
+1- Başla
+2- Yaz "Yarıçap"
+3- Oku Yaricap
+4- Yaz "Yükseklik"
+5- Oku Yukseklik
+6- Hacim = PI * Yaricap * Yaricap / Yukseklik
+7- Yaz "Hacim"
+8- Yaz Hacim
+9- Dur
