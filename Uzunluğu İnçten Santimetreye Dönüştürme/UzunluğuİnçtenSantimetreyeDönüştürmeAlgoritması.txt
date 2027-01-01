@@ -1,0 +1,10 @@
+----------------------------------------------------
+Uzunluğu İnçten Santimetreye Dönüştürme Algoritması
+----------------------------------------------------
+1- Başla
+2- Yaz "Uzunluk (İnç)"
+3- Oku UzunlukInc
+4- UzunlukSantimetre = UzunlukInc * 2.54
+5- Yaz "Uzunluk (cm)"
+6- Yaz UzunlukSantimetre
+7- Dur
