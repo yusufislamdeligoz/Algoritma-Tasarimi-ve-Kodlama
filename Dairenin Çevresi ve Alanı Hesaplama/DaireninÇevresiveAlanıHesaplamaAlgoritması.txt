@@ -1,0 +1,13 @@
+--------------------------
+Dairenin Çevresi ve Alanı
+--------------------------
+1- Başla
+2- Yaz "Yarıçap"
+3- Oku Yaricap
+4- Cevre = 2 * PI * Yaricap
+5- Alan = PI * Yaricap * Yaricap
+6- Yaz "Alan"
+7- Yaz Alan
+8- Yaz "Çevre"
+9- Yaz Cevre
+10- Dur
